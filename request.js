@@ -1,3 +1,4 @@
+// Exhume Action demo: touching this file to see what its ghosts say.
 'use strict'
 
 var http = require('http')
